@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@archivedbooks_ · 윤 | 북스타그램 — 추천 도서</title>
+<meta name="description" content="윤 | 북스타그램(@archivedbooks_)이 읽고 소개한 책 모음. 오늘의 밀리의 서재 4선과 이전 피드 도서를 한 페이지에서.">
+<meta name="theme-color" content="#F8F2E6">
+<meta property="og:title" content="@archivedbooks_ · 윤 | 북스타그램 — 추천 도서">
+<meta property="og:description" content="오늘의 밀리의 서재 4선과 이전 피드 도서를 한 페이지에서. 도서 링크는 알라딘으로 연결됩니다.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F8F2E6'/%3E%3Cpath d='M18 18h13v29H18zM33 18h13v29H33z' fill='%23B0552F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F8F2E6;
+    --cream-deep:#F1E7D4;
+    --paper:#FFFCF5;
+    --ink:#2B2118;
+    --ink-soft:#5B4B3B;
+    --ink-faint:#8C7A64;
+    --line:#E2D5BE;
+    --clay:#B0552F;
+    --clay-deep:#8E4023;
+    --sage:#6E7F63;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html{scroll-behavior:smooth;}
+  body{
+    background-color:var(--cream);
+    background-image:
+      radial-gradient(120% 60% at 50% -10%, #FFFDF7 0%, rgba(255,253,247,0) 60%),
+      radial-gradient(80% 50% at 100% 100%, #F2E4CC 0%, rgba(242,228,204,0) 70%);
+    color:var(--ink);
+    font-family:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo","Noto Serif KR",serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:0;
+  }
+  .wrap{max-width:520px;margin:0 auto;padding:0 20px 56px;}
+
+  /* ---------- header ---------- */
+  header{padding:44px 0 30px;text-align:center;}
+  .eyebrow{
+    font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--ink-faint);margin-bottom:18px;
+  }
+  .avatar{
+    width:66px;height:66px;margin:0 auto 16px;border-radius:50%;
+    background:linear-gradient(160deg,#EFE0C6,#DCC7A6);
+    border:1px solid #D9C6A6;
+    display:flex;align-items:center;justify-content:center;
+    font-size:26px;color:var(--clay-deep);
+    box-shadow:0 6px 18px rgba(140,110,70,.16), inset 0 1px 0 #FFF8EA;
+  }
+  h1{
+    font-family:"Nanum Myeongjo",serif;
+    font-size:23px;font-weight:800;line-height:1.35;letter-spacing:-0.02em;
+  }
+  .handle{
+    display:inline-block;margin-top:7px;
+    font-size:12.5px;letter-spacing:.06em;color:var(--clay);
+    text-decoration:none;border-bottom:1px solid rgba(176,85,47,.35);padding-bottom:1px;
+  }
+  .tagline{
+    font-size:13.5px;color:var(--ink-soft);margin-top:14px;line-height:1.7;
+  }
+  .rule{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    margin:26px auto 0;color:#C3AF92;font-size:12px;letter-spacing:.2em;
+  }
+  .rule::before,.rule::after{content:"";height:1px;width:46px;background:var(--line);}
+
+  /* ---------- section ---------- */
+  section{margin-top:40px;}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px;}
+  .sec-title{
+    font-family:"Nanum Myeongjo",serif;font-size:17px;font-weight:800;letter-spacing:-0.02em;
+  }
+  .sec-title span{color:var(--clay);}
+  .sec-note{font-size:11px;letter-spacing:.12em;color:var(--ink-faint);white-space:nowrap;}
+  .sec-sub{font-size:12.5px;color:var(--ink-faint);margin:-8px 0 18px;}
+
+  /* ---------- card ---------- */
+  .card{
+    position:relative;
+    display:flex;gap:14px;align-items:stretch;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:14px;
+    margin-bottom:14px;
+    box-shadow:0 2px 0 rgba(226,213,190,.55), 0 10px 24px -18px rgba(70,50,30,.55);
+  }
+  .card + .card{margin-top:0;}
+  .cover{
+    flex:0 0 84px;width:84px;align-self:flex-start;border-radius:7px;overflow:hidden;
+    background:var(--cream-deep);
+    box-shadow:0 4px 10px -4px rgba(60,40,20,.45);
+  }
+  .cover img{display:block;width:100%;height:auto;}
+  .body{flex:1;min-width:0;display:flex;flex-direction:column;}
+  .rank{
+    font-size:10.5px;letter-spacing:.16em;color:var(--ink-faint);
+    margin-bottom:3px;
+  }
+  .title{
+    font-family:"Nanum Myeongjo",serif;font-size:15.5px;font-weight:800;line-height:1.4;
+    letter-spacing:-0.02em;
+  }
+  .meta{font-size:11.5px;color:var(--ink-faint);margin-top:3px;}
+  .hook{
+    font-size:12.5px;color:var(--ink-soft);line-height:1.6;margin-top:8px;
+  }
+  .badge{
+    display:inline-block;margin-top:9px;align-self:flex-start;
+    font-size:10.5px;letter-spacing:.02em;color:var(--clay-deep);
+    background:#F6E7D8;border:1px solid #EBD3BE;border-radius:999px;
+    padding:3px 9px;
+  }
+  .feed-link{
+    display:inline-block;margin-top:9px;align-self:flex-start;
+    font-size:10.5px;color:var(--ink-faint);text-decoration:none;
+    border-bottom:1px dotted #D3C1A6;padding-bottom:1px;
+  }
+  .sec-link{
+    display:inline-block;margin:-8px 0 18px;font-size:11.5px;color:var(--clay);
+    text-decoration:none;border-bottom:1px solid rgba(176,85,47,.3);
+  }
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    margin-top:12px;
+    background:var(--clay);color:#FFF9F0;
+    text-decoration:none;border-radius:10px;
+    padding:10px 12px;
+    font-family:"Gowun Batang",serif;font-size:12.5px;letter-spacing:.02em;
+    box-shadow:0 2px 0 var(--clay-deep);
+    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .btn:active{transform:translateY(1px);box-shadow:0 1px 0 var(--clay-deep);background:var(--clay-deep);}
+  .btn .arrow{font-size:13px;line-height:1;transform:translateY(-.5px);}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:46px;text-align:center;}
+  .footer-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:22px 18px;
+    box-shadow:0 2px 0 rgba(226,213,190,.55);
+  }
+  .footer-card .f-title{
+    font-family:"Nanum Myeongjo",serif;font-size:14.5px;font-weight:800;letter-spacing:-0.02em;
+  }
+  .footer-card p{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.7;}
+  .ig-btn{
+    display:inline-flex;align-items:center;gap:6px;
+    margin-top:14px;padding:9px 16px;border-radius:999px;
+    border:1px solid var(--line);background:var(--cream-deep);
+    color:var(--ink);text-decoration:none;font-size:12px;
+  }
+  .tiny{
+    font-size:10.5px;color:var(--ink-faint);margin-top:22px;line-height:1.8;
+  }
+  .tiny a{color:var(--ink-faint);}
+  @media (max-width:360px){
+    .cover{flex-basis:74px;width:74px;}
+    .title{font-size:14.5px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Bookstagram · 추천 도서</div>
+    <div class="avatar" aria-hidden="true">윤</div>
+    <h1>윤 | 북스타그램</h1>
+    <a class="handle" href="https://www.instagram.com/archivedbooks_/" target="_blank" rel="noopener">@archivedbooks_</a>
+    <p class="tagline">읽은 책들만 솔직하게 기록해요 📚<br>서평·협찬·콘텐츠 문의는 인스타 DM으로 💌</p>
+    <div class="rule">BOOKSHELF</div>
+  </header>
+
+  <section id="today">
+    <div class="sec-head">
+      <h2 class="sec-title">오늘의 추천 <span>·</span> 밀리의 서재 4선</h2>
+      <div class="sec-note">2026.12</div>
+    </div>
+    <p class="sec-sub">연말에 침대 위에서 정주행하기 좋은, 2026 화제작 네 권.</p>
+    <a class="sec-link" href="https://www.instagram.com/p/Dg6NfAPJYVR/" target="_blank" rel="noopener">📷 이 포스트 보기</a>
+
+    <article class="card">
+      <div class="cover"><img src="covers/bbang.jpg" alt="빵충 사육 준수 사항 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">01</div>
+        <div class="title">빵충 사육 준수 사항</div>
+        <div class="meta">김혜영 · 안전가옥</div>
+        <p class="hook">소금빵을 닮은 식용 애벌레, 그걸 키우면 인생이 바뀐다면?</p>
+        <span class="badge">2026 밀리 어워즈 올해의 책</span>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=398726639" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cover"><img src="covers/xmas.jpg" alt="크리스마스 타일 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">02</div>
+        <div class="title">크리스마스 타일</div>
+        <div class="meta">김금희 · 창비</div>
+        <p class="hook">네 편의 크리스마스, 서로 다른 겨울을 건너는 사람들.</p>
+        <span class="badge">12월 제철 · 연작소설</span>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=305204156" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cover"><img src="covers/love.jpg" alt="누군가를 이토록 사랑한 적 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">03</div>
+        <div class="title">누군가를 이토록 사랑한 적</div>
+        <div class="meta">이병률 · 문학과지성사</div>
+        <p class="hook">사랑이 지나간 자리에 남는, 마음의 리듬.</p>
+        <span class="badge">2026 밀리 어워즈 시·에세이</span>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=338244352" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cover"><img src="covers/money.jpg" alt="독하게 돈 공부 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">04</div>
+        <div class="title">독하게 돈 공부</div>
+        <div class="meta">박소연 · 메이븐</div>
+        <p class="hook">새해 목표 세우기 전에, 흔들리지 않는 현금흐름부터.</p>
+        <span class="badge">2026 밀리 어워즈 경제·경영</span>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=397270202" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+  </section>
+
+  <section id="past">
+    <div class="sec-head">
+      <h2 class="sec-title">이전 피드 도서</h2>
+      <div class="sec-note">2026.10</div>
+    </div>
+    <p class="sec-sub">그동안 피드에 올린 책들도 한곳에 모았어요.</p>
+
+    <article class="card">
+      <div class="cover"><img src="covers/funeral.jpg" alt="나의 완벽한 장례식 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">READ #01</div>
+        <div class="title">나의 완벽한 장례식</div>
+        <div class="meta">조현선 · 북로망스</div>
+        <p class="hook">새벽 병원 매점, 망자들이 마지막 인사를 들고 찾아온다.</p>
+        <a class="feed-link" href="https://www.instagram.com/p/De5o7XNjr37/" target="_blank" rel="noopener">인스타 피드에서 보기</a>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=383575374" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cover"><img src="covers/corpse.jpg" alt="내 시체를 찾아주세요 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">READ #02</div>
+        <div class="title">내 시체를 찾아주세요</div>
+        <div class="meta">호시즈키 와타루 · 반타</div>
+        <p class="hook">“내 시체를 찾아주세요.” 그 한 줄로 시작되는 마지막 미스터리.</p>
+        <a class="feed-link" href="https://www.instagram.com/p/De5oOS3Dq_p/" target="_blank" rel="noopener">인스타 피드에서 보기</a>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=368855224" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cover"><img src="covers/stars.jpg" alt="잘못은 우리 별에 있어 표지" loading="lazy"></div>
+      <div class="body">
+        <div class="rank">READ #03</div>
+        <div class="title">잘못은 우리 별에 있어</div>
+        <div class="meta">존 그린 · 북폴리오</div>
+        <p class="hook">끝이 정해져 있다는 걸 알아도, 사랑을 시작할 수 있을까.</p>
+        <a class="feed-link" href="https://www.instagram.com/p/De5lkUIDnx_/" target="_blank" rel="noopener">인스타 피드에서 보기</a>
+        <a class="btn" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=18518071" target="_blank" rel="noopener">책 보러 가기 <span class="arrow">→</span></a>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <div class="footer-card">
+      <div class="f-title">읽고 싶은 책, 같이 골라요 📖</div>
+      <p>추천받고 싶은 책이나 서평 요청은<br>인스타그램 DM으로 편하게 보내주세요.</p>
+      <a class="ig-btn" href="https://www.instagram.com/archivedbooks_/" target="_blank" rel="noopener">@archivedbooks_ 바로가기</a>
+    </div>
+    <p class="tiny">
+      도서 구매 링크는 알라딘으로 연결됩니다.<br>
+      © 2026 윤 | 북스타그램
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
